@@ -54,3 +54,9 @@ The app will should be accessible at http://localhost:3000.
 - Results with long names are pootly presented without linebreaks
 - Detailed view should present more data and have image stack vertically on very narrow displays
 - Material Tailwind was a poor choice that should have been avoided
+
+## License
+
+Copyright (C) 2023 Nidde Nedelius
+
+Licensed under the [GNU Affero General Public License v3.0 or later](LICENSE) (`AGPL-3.0-or-later`). You may use, study, change and share it, as long as anything you distribute or run as a network service based on it is shared under the same license, with its source.
